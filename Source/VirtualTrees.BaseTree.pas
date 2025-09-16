@@ -21549,7 +21549,7 @@ begin
         SetOffsetY(FOffsetY - R.Top);
     end
     else
-      if (R.Bottom > ClientHeight) or Center then
+      if ((R.Bottom > ClientHeight) and (R.Height < ClientHeight)) or Center then
       begin
         HScrollBarVisible := (ScrollBarOptions.ScrollBars in [System.UITypes.TScrollStyle.ssBoth, System.UITypes.TScrollStyle.ssHorizontal]) and
           (ScrollBarOptions.AlwaysVisible or (FRangeX > ClientWidth));
